@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Character Counter</title>
+    <link rel="stylesheet" href="style7.css">
+</head>
+<body>
+    <div class="container">
+        <label for="charTextarea">Enter your message (max 100 characters):</label>
+        <textarea id="charTextarea" oninput="updateCounter()" rows="5" maxlength="100"></textarea>
+        <div id="counterArea">
+            <span id="charCount">0</span> / 100 characters
+        </div>
+        <p id="warningMessage" class="hidden">Character limit exceeded! Further typing is disabled.</p>
+    </div>
+
+    <script src="file7.js"></script>
+</body>
+</html>

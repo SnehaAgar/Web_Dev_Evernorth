@@ -1,0 +1,18 @@
+.color-box {
+    width: 2000px;
+    height: 2000px;
+    background-color: lightgray; 
+    border: 1px solid black;
+    margin-bottom: 10px;
+    transition: background-color 0.3s ease; 
+}
+
+button {
+    padding: 10px 15px;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+#redBtn { background-color: red; }
+#greenBtn { background-color: green; }
+#blueBtn { background-color: blue; }
